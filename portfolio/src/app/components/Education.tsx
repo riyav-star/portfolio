@@ -27,7 +27,7 @@ export default function Education() {
               Data Structures, Intro to Artificial Intelligence,
               Computer Architecture, Numerical Analysis, Data 101,
               Data Management for Data Science, Statistical Inference
-              for Data Science, Linear Algebra, Calculus I & II
+              for Data Science, Intro to Linear Algebra, Calculus I & II
             </p>
           </div>
 
