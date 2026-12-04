@@ -61,7 +61,7 @@ const experiences = [
   {
     title: "Teacher Assistant",
     company: "JEI Learning Center",
-    date: "2021 – 2023",
+    date: "Jan 2022 – Mar 2023",
     description: [
       "Provided individualized and small-group instruction to students in mathematics and academic subjects.",
       "Graded assignments, tracked student progress, and communicated updates with parents.",
