@@ -24,45 +24,27 @@ export default function Navbar() {
 
   return (
     <header className={`navbar ${scrolled ? "navbar-scrolled" : ""}`}>
-      <div className="navbar-container">
+      <div className="nav-container">
         {/* Logo */}
         <a
-          href="#home"
-          className="navbar-logo"
+          href="#"
+          className="nav-logo"
           onClick={closeMenu}
-          aria-label="Go to home"
+          aria-label="Go to top"
         >
           RV
         </a>
 
         {/* Desktop / Mobile Navigation */}
         <nav
-          className={`navbar-links ${menuOpen ? "open" : ""}`}
+          className={`nav-links ${menuOpen ? "open" : ""}`}
           aria-label="Main navigation"
         >
-          <a href="#about" onClick={closeMenu}>
-            About
-          </a>
-
-          <a href="#education" onClick={closeMenu}>
-            Education
-          </a>
-
-          <a href="#projects" onClick={closeMenu}>
-            Projects
-          </a>
-
-          <a href="#experience" onClick={closeMenu}>
-            Experience
-          </a>
-
-          <a href="#skills" onClick={closeMenu}>
-            Skills
-          </a>
-
-          <a href="#contact" onClick={closeMenu}>
-            Contact
-          </a>
+          <a href="#about" onClick={closeMenu}>About</a>
+          <a href="#education" onClick={closeMenu}>Education</a>
+          <a href="#projects" onClick={closeMenu}>Projects</a>
+          <a href="#experience" onClick={closeMenu}>Experience</a>
+          <a href="#skills" onClick={closeMenu}>Skills</a>
         </nav>
 
         {/* Mobile Menu Button */}
@@ -81,3 +63,4 @@ export default function Navbar() {
     </header>
   );
 }
+
