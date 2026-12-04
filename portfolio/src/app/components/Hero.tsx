@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 
 export default function Hero() {
@@ -44,9 +43,17 @@ export default function Hero() {
           >
             GitHub
           </a>
+
+          <a
+            href="https://www.linkedin.com/in/riya-venkat-125958220"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="button secondary"
+          >
+            LinkedIn
+          </a>
         </div>
       </div>
     </section>
   );
 }
-
