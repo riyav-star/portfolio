@@ -2164,3 +2164,18 @@ body {
     background-attachment: scroll;
   }
 }
+
+
+/* Bigger pink section headings, no sub headings */
+.section .section-label,
+#about .section-label {
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  margin-bottom: 0;
+}
+
+.section h2 {
+  display: none;
+}
